@@ -1,20 +1,16 @@
 <div align="center">
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=190&section=header&text=Ahmed%20Aljaradi&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Science&descAlignY=60&descSize=17" alt="Ahmed Aljaradi — Computer Science" />
 
 ### Full-Stack Developer · Flutter · AI
-
 Building web, mobile, and AI-powered applications.
 
 [![GitHub](https://img.shields.io/badge/GitHub-1HHHHHHHHHH1-181717?style=flat&logo=github)](https://github.com/1HHHHHHHHHH1)
 ![University](https://img.shields.io/badge/Thamar_University-Yemen-2563EB?style=flat)
-
 </div>
 
 ---
 
 ## 👨‍💻 About Me
-
 ```javascript
 const ahmed = {
   name: "Ahmed Aljaradi",
@@ -25,13 +21,11 @@ const ahmed = {
   currentlyBuilding: ["Shark Space"]
 };
 ```
-
 I enjoy developing complete products across frontend and backend, building cross-platform apps with Flutter, and exploring practical AI solutions.
 
 ---
 
 ## 🧰 Tech Stack
-
 <p align="center">
   <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="C sharp" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C plus plus" />
@@ -42,7 +36,6 @@ I enjoy developing complete products across frontend and backend, building cross
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
 </p>
-
 - **Frontend:** Frontend development
 - **Backend:** Backend development, SQL, PostgreSQL, Supabase
 - **Mobile:** Flutter, Dart
@@ -53,10 +46,9 @@ I enjoy developing complete products across frontend and backend, building cross
 ## 🌟 Featured Project
 
 ### 🦈 [Shark Space](https://github.com/1HHHHHHHHHH1/koko)
+A cross-platform Flutter app that helps entrepreneurs showcase their ventures and connect with potential investors. It includes project discovery, mutual-interest matching, ratings, advanced search, role-based profiles, and real-time chat.
 
-A Flutter app where entrepreneurs can present their projects and connect with potential investors.
-
-**Built with:** Flutter · Dart · Supabase · PostgreSQL
+**Built with:** Flutter · Dart · Riverpod · Supabase · PostgreSQL
 
 ---
 
@@ -70,7 +62,6 @@ A Flutter app where entrepreneurs can present their projects and connect with po
 ---
 
 ## 🎓 Education
-
 **Computer Science Graduate** · Thamar University · Yemen
 
 ---
@@ -78,5 +69,4 @@ A Flutter app where entrepreneurs can present their projects and connect with po
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/Connect_on-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/1HHHHHHHHHH1)
-
 </div>
