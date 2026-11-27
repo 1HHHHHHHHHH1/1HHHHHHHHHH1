@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=190&section=header&text=Ahmed%20Algradi&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20%7C%20Full-Stack%20%7C%20Flutter%20%7C%20AI&descAlignY=60&descSize=17" alt="Ahmed Algradi — Computer Science, Full-Stack, Flutter and AI" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=190&section=header&text=Ahmed%20Algradi&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20%7C%20Full-Stack%20%7C%20Flutter%20%7C%20AI&descAlignY=60&descSize=17" alt="Ahmed Aljaradi — Computer Science" />
 
 ### Computer Science Graduate · Thamar University, Yemen
 
