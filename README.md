@@ -1,40 +1,52 @@
-# Hi, I'm .com7 👋
+<div align="center">
 
-### Computer Science Graduate | Full-Stack Developer | Flutter & AI
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=190&section=header&text=Ahmed%20Algradi&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20%7C%20Full-Stack%20%7C%20Flutter%20%7C%20AI&descAlignY=60&descSize=17" alt="Ahmed Algradi — Computer Science, Full-Stack, Flutter and AI" />
 
-I'm a Computer Science graduate and software developer who enjoys building useful products across frontend, backend, mobile, and artificial intelligence.
+### Computer Science Graduate · Thamar University, Yemen
+
+Building web, mobile, and AI-powered applications.
+
+[![GitHub](https://img.shields.io/badge/GitHub-1HHHHHHHHHH1-181717?style=flat&logo=github)](https://github.com/1HHHHHHHHHH1)
+![University](https://img.shields.io/badge/Thamar_University-Yemen-2563EB?style=flat)
+
+</div>
 
 ---
 
-## 🧑‍💻 About Me
+## 👨‍💻 About Me
 
 ```javascript
-const developer = {
-  education: "Computer Science Graduate",
-  focusAreas: [
-    "Frontend Development",
-    "Backend Development",
-    "Flutter App Development",
-    "Artificial Intelligence"
-  ],
-  languages: ["Dart", "Python"],
-  currentlyBuilding: [
-    "Shark Space — connecting entrepreneurs with potential investors"
-  ],
-  technologies: ["Flutter", "Supabase", "PostgreSQL"],
-  askMeAbout: ["Full-Stack Development", "Flutter", "AI"]
+const ahmed = {
+  name: "Ahmed Algradi",
+  education: "Computer Science Graduate — Thamar University, Yemen",
+  interests: ["Full-Stack Development", "Flutter", "Artificial Intelligence"],
+  programmingLanguages: ["C#", "C++", "Dart", "Python"],
+  databases: ["SQL", "PostgreSQL"],
+  currentlyBuilding: ["Shark Space"]
 };
 ```
 
+I enjoy developing complete products across frontend and backend, building cross-platform apps with Flutter, and exploring practical AI solutions.
+
 ---
 
-## 🛠️ Skills & Technologies
+## 🧰 Tech Stack
+
+<p align="center">
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="C sharp" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C plus plus" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+</p>
 
 - **Frontend:** Frontend development
-- **Backend:** Backend development
+- **Backend:** Backend development, SQL, PostgreSQL, Supabase
 - **Mobile:** Flutter, Dart
-- **Artificial Intelligence:** AI development, Python
-- **Project technologies:** Supabase, PostgreSQL
+- **AI:** Artificial intelligence development
 
 ---
 
@@ -42,12 +54,29 @@ const developer = {
 
 ### 🦈 [Shark Space](https://github.com/1HHHHHHHHHH1/koko)
 
-A Flutter application where entrepreneurs can showcase their projects and connect with potential investors.
+A Flutter app where entrepreneurs can present their projects and connect with potential investors.
 
-**Tech:** Flutter · Dart · Supabase · PostgreSQL
+**Built with:** Flutter · Dart · Supabase · PostgreSQL
 
 ---
 
-## 🌐 Connect
+## 📊 GitHub Analytics
 
-- [GitHub](https://github.com/1HHHHHHHHHH1)
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=1HHHHHHHHHH1&show_icons=true&theme=tokyonight&hide_border=true" alt="Ahmed's GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1HHHHHHHHHH1&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages in public repositories" />
+</div>
+
+---
+
+## 🎓 Education
+
+**Computer Science Graduate** · Thamar University · Yemen
+
+---
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/Connect_on-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/1HHHHHHHHHH1)
+
+</div>
