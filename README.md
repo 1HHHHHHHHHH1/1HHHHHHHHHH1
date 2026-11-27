@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=190&section=header&text=Ahmed%20Algradi&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20%7C%20Full-Stack%20%7C%20Flutter%20%7C%20AI&descAlignY=60&descSize=17" alt="Ahmed Aljaradi — Computer Science" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=190&section=header&text=Ahmed%20Aljaradi&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Science&descAlignY=60&descSize=17" alt="Ahmed Aljaradi — Computer Science" />
 
-### Computer Science Graduate · Thamar University, Yemen
+### Full-Stack Developer · Flutter · AI
 
 Building web, mobile, and AI-powered applications.
 
@@ -17,7 +17,7 @@ Building web, mobile, and AI-powered applications.
 
 ```javascript
 const ahmed = {
-  name: "Ahmed Algradi",
+  name: "Ahmed Aljaradi",
   education: "Computer Science Graduate — Thamar University, Yemen",
   interests: ["Full-Stack Development", "Flutter", "Artificial Intelligence"],
   programmingLanguages: ["C#", "C++", "Dart", "Python"],
