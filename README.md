@@ -4,7 +4,7 @@
 ### Full-Stack Developer · Flutter · AI
 Building web, mobile, and AI-powered applications.
 
-[![GitHub](https://img.shields.io/badge/GitHub-1HHHHHHHHHH1-181717?style=flat&logo=github)](https://github.com/1HHHHHHHHHH1)
+[![GitHub](https://img.shields.io/badge/GitHub-Ahmed-Aljaradi-181717?style=flat&logo=github)](https://github.com/Ahmed-Aljaradi)
 ![University](https://img.shields.io/badge/Thamar_University-Yemen-2563EB?style=flat)
 </div>
 
@@ -45,7 +45,7 @@ I enjoy developing complete products across frontend and backend, building cross
 
 ## 🌟 Featured Project
 
-### 🦈 [Shark Space](https://github.com/1HHHHHHHHHH1/koko)
+### 🦈 [Shark Space](https://github.com/Ahmed-Aljaradi/koko)
 A cross-platform Flutter app that helps entrepreneurs showcase their ventures and connect with potential investors. It includes project discovery, mutual-interest matching, ratings, advanced search, role-based profiles, and real-time chat.
 
 **Built with:** Flutter · Dart · Riverpod · Supabase · PostgreSQL
@@ -55,7 +55,7 @@ A cross-platform Flutter app that helps entrepreneurs showcase their ventures an
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=1HHHHHHHHHH1&show_icons=true&theme=tokyonight&hide_border=true" alt="Ahmed's GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ahmed-Aljaradi&show_icons=true&theme=tokyonight&hide_border=true" alt="Ahmed's GitHub statistics" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1HHHHHHHHHH1&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages in public repositories" />
 </div>
 
@@ -68,5 +68,5 @@ A cross-platform Flutter app that helps entrepreneurs showcase their ventures an
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/Connect_on-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/1HHHHHHHHHH1)
+[![GitHub](https://img.shields.io/badge/Connect_on-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Ahmed-Aljaradi)
 </div>
