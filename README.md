@@ -4,7 +4,6 @@
 ### Full-Stack Developer · Flutter · AI
 Building web, mobile, and AI-powered applications.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Ahmed-Aljaradi-181717?style=flat&logo=github)](https://github.com/Ahmed-Aljaradi)
 ![University](https://img.shields.io/badge/Thamar_University-Yemen-2563EB?style=flat)
 </div>
 
@@ -44,7 +43,7 @@ I enjoy developing complete products across frontend and backend, building cross
 
 ## 🌟 Featured Project
 
-### 🦈 [Shark Space](https://github.com/Ahmed-Aljaradi/koko)
+### 🦈 [Shark Space](https://github.com/Ahmed-Aljaradi/Shark-Space)
 A cross-platform Flutter app that helps entrepreneurs showcase their ventures and connect with potential investors. It includes project discovery, mutual-interest matching, ratings, advanced search, role-based profiles, and real-time chat.
 
 **Built with:** Flutter · Dart · Riverpod · Supabase · PostgreSQL
