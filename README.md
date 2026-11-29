@@ -18,7 +18,6 @@ const ahmed = {
   interests: ["Full-Stack Development", "Flutter", "Artificial Intelligence"],
   programmingLanguages: ["C#", "C++", "Dart", "Python"],
   databases: ["SQL", "PostgreSQL"],
-  currentlyBuilding: ["Shark Space"]
 };
 ```
 I enjoy developing complete products across frontend and backend, building cross-platform apps with Flutter, and exploring practical AI solutions.
