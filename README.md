@@ -56,7 +56,7 @@ A cross-platform Flutter app that helps entrepreneurs showcase their ventures an
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ahmed-Aljaradi&show_icons=true&theme=tokyonight&hide_border=true" alt="Ahmed's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1HHHHHHHHHH1&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages in public repositories" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmed-Aljaradi&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages in public repositories" />
 </div>
 
 ---
